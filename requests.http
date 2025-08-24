@@ -1,0 +1,29 @@
+GET http://localhost:3333/users
+
+###
+
+GET http://localhost:3333/users?search=Silva
+
+###
+
+POST http://localhost:3333/users
+Content-Type: application/json
+
+{
+    "name": "João Silva",
+    "email": "joao@email.com"
+}
+
+###
+
+PUT http://localhost:3333/users/5b7d8210-0a25-4f43-9b12-42d12be92e5e
+Content-Type: application/json
+
+{
+    "name": "Camila Souza",
+    "email": "camila.souza@example.com"
+}
+
+###
+
+DELETE  http://localhost:3333/users/da8fbd2e-cbfa-4060-b428-58c188874142
